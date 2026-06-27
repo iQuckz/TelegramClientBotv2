@@ -267,7 +267,7 @@ class BotRepository(
             val response = api.sendSticker(
                 token = bot.token,
                 chatId = chatId,
-                sticker = stickerFileId,
+                stickerFileId = stickerFileId,
                 replyToMessageId = replyToMessageId
             )
 

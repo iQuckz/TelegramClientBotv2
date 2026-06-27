@@ -22,6 +22,8 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import com.example.data.BotEntity
+import com.example.data.ChatEntity
 import com.example.ui.AddBotDialog
 import com.example.ui.BotListScreen
 import com.example.ui.ChatListScreen
