@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Bot Client",
+  "description": "A client-side Telegram Bot client designed with an iOS aesthetic, offline storage, and multi-bot management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
